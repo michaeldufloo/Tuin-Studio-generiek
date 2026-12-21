@@ -4,7 +4,7 @@ Ontwerp je eigen tuin met Codex of Claude. Je begint met je wensen en een eenvou
 
 **[Open de stap-voor-stapgids (PDF)](Begin-hier.pdf)** · [Open de tuinwijzer voor je assistent](AGENTS.md)
 
-## Meteen beginnen
+## Meteen beginnen zonder GitHub-account
 
 1. Open [AGENTS.md](AGENTS.md) en klik op **Raw**. Kopieer de hele tekst van het bestand.
 2. Plak die tekst in een nieuw gesprek in Claude of Codex.
@@ -32,7 +32,7 @@ eigen meting en wacht op mijn akkoord voordat je de tuin gaat inrichten.
 
 ## Verdergaan op je eigen computer
 
-Wil je de tekeningen en keuzes in een eigen map bewaren? Volg dan route B op pagina 1 van de [gids](Begin-hier.pdf). Open de opgehaalde map in Codex of Claude Code. Beide gebruiken dezelfde tuinwijzer. Bij schrijftoegang houdt de assistent je voortgang bij in **Mijn tuin/Stand van zaken.md**.
+Wil je de tekeningen en keuzes in een eigen map bewaren? Volg dan route B op pagina 1 van de [gids](Begin-hier.pdf). Bewaar [AGENTS.md](AGENTS.md) en [CLAUDE.md](CLAUDE.md) in één map en open die in Codex of Claude Code. Beide gebruiken dezelfde tuinwijzer. Bij schrijftoegang houdt de assistent je voortgang bij in **Mijn tuin/Stand van zaken.md**.
 
 ```text
 Lees AGENTS.md en Mijn tuin/Stand van zaken.md. Waar waren we gebleven?
@@ -43,6 +43,6 @@ Werk je alleen in een chat? Vraag aan het einde om een korte samenvatting. Bewaa
 
 ## Wat houd je voor jezelf?
 
-Bewaar je eigen scans, foto's, tekeningen en notities in de lokale map **Mijn tuin**. Git negeert die map standaard. Zet privébestanden ook niet in een reactie op GitHub. Kies bewust welke gegevens je aan je AI-dienst geeft. Een adres is voor de eerste schets overbodig.
+Bewaar je eigen scans, foto's, tekeningen en notities in de lokale map **Mijn tuin**. Zet privébestanden nooit op GitHub, ook niet in een reactie. Kies bewust welke gegevens je aan je AI-dienst geeft. Een adres is voor de eerste schets overbodig.
 
-Deel met anderen alleen de link naar deze repository. De eigenaar bepaalt wie toegang krijgt.
+Wil je de tuinwijzer delen? Stuur de link naar deze openbare pagina. Iedereen kan de gids en de instructies zonder GitHub-account openen.
