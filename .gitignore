@@ -1,4 +1,4 @@
-# Alleen de gedeelde tuinwijzer en de startgids horen in deze repository.
+# Alleen de gedeelde tuinwijzer en de twee gidsen horen in deze repository.
 # Lokale ontwerpen, scans en notities blijven buiten versiebeheer.
 /*
 !/.gitignore
@@ -6,4 +6,5 @@
 !/AGENTS.md
 !/CLAUDE.md
 !/Begin-hier.pdf
+!/Tuinontwerp-in-de-chat.pdf
 /Mijn tuin/

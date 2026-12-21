@@ -2,9 +2,19 @@
 
 Ontwerp je eigen tuin met Codex of Claude. Je begint met je wensen en een eenvoudige plattegrond. Daarna vergelijk je twee indelingen, met ruimte om te lopen, te zitten en deuren te openen.
 
-**[Open de stap-voor-stapgids (PDF)](Begin-hier.pdf)** · [Open de tuinwijzer voor je assistent](AGENTS.md)
+## Kies hoe je wilt beginnen
 
-## Meteen beginnen zonder GitHub-account
+**[Alleen in de chat met Codex of Claude (PDF)](Tuinontwerp-in-de-chat.pdf)**
+
+Open een nieuw gesprek en plak het groene startbericht van pagina 1. Je hebt alleen deze gids nodig. Op pagina 7 lees je hoe je later verdergaat in een nieuwe chat.
+
+**[Werken met de tuinwijzer en een eigen projectmap (PDF)](Begin-hier.pdf)**
+
+Volg route B op pagina 1 als je je tekeningen en keuzes op je computer wilt bijhouden. Je kunt de [volledige tuinwijzer](AGENTS.md) ook rechtstreeks in een chat gebruiken.
+
+Voor beide gidsen heb je geen GitHub-account nodig.
+
+## De volledige tuinwijzer in een gesprek gebruiken
 
 1. Open [AGENTS.md](AGENTS.md) en klik op **Raw**. Kopieer de hele tekst van het bestand.
 2. Plak die tekst in een nieuw gesprek in Claude of Codex.
@@ -92,7 +102,7 @@ Lees AGENTS.md en Mijn tuin/Stand van zaken.md. Waar waren we gebleven?
 Help me met de volgende stap.
 ```
 
-Werk je alleen in een chat? Vraag aan het einde om een korte samenvatting. Bewaar die zelf en plak haar bij de start van een volgend gesprek onder de tuinwijzer.
+Werk je alleen in een chat? Gebruik de twee berichten op pagina 7 van de [chatgids](Tuinontwerp-in-de-chat.pdf) om je keuzes samen te vatten en later verder te gaan.
 
 ## Wat houd je voor jezelf?
 
